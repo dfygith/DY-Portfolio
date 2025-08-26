@@ -1,0 +1,365 @@
+/* Global Styles */
+body {
+    background-color: #3F2860;
+    color: #40407A;
+    font-family: Verdana, Arial, sans-serif;
+    margin: 0; 
+  }
+  
+  * {
+    box-sizing: border-box;
+  }
+  
+  /* Header Styles */
+  header {
+    background-image: url('sunrise.jpg'); 
+    background-size: cover; 
+    background-position: center;
+    background-color: #40407A; 
+    color: white; 
+    font-size: 90%; 
+    margin-top: 50px; 
+    min-height: 200px; 
+  }
+  
+  header a:link,
+  header a:visited {
+    text-decoration: none; 
+    color: #FFF; 
+  }
+
+  header a {
+    color: #FFF;
+  }
+  
+  
+  header a:hover {
+    color: #EDF5F5; 
+  }
+  
+  /* Navigation Styles */
+  nav {
+    width: 100%; 
+    padding-top: 0.5em; 
+    position: fixed; 
+    top: 0;
+    left: 0;
+    margin: 0;
+    padding-right: 0;
+    text-align: right; 
+    background-color: white; 
+    z-index: 9999; 
+  }
+  
+  nav ul {
+    list-style-type: none; 
+    display: flex; 
+    flex-wrap: wrap; 
+    margin: 0; 
+    font-size: 1.2em; 
+  }
+  
+  nav li {
+    display: inline; 
+    padding: 0 1em; 
+    width: 40%; 
+  }
+  
+  nav a {
+    display: block; 
+    text-decoration: none; 
+  }
+  
+  nav a:link {
+    color: #3F2860;
+  }
+  
+  nav a:visited {
+    color: #497777;
+  }
+  
+  nav a:hover {
+    color: #A26100; 
+  }
+  
+  /* Wrapper Styles */
+  #wrapper {
+    padding: 2em; 
+  }
+  
+  /* Main Content Styles */
+  main {
+    padding-left: 2em;
+    padding-right: 2em;
+    padding-top: 1em;
+    
+    
+  }
+  
+  
+  #mathero,
+  #loungehero {
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 300px;
+    display: none; 
+  }
+  
+  #mathero {
+    background-image: url('yogamat.jpg'); 
+  }
+  
+  #loungehero {
+    background-image: url('yogalounge.jpg');
+  }
+  
+  /* Header Section Classes */
+  .home,
+  .content {
+    height: 20vh; 
+    padding-top: 2em; 
+    padding-left: 10%; 
+  }
+  
+  /* Section Padding */
+  section {
+    padding-left: 0.5em; 
+    padding-right: 0.5em; 
+    margin-bottom: 1em; 
+  }
+  
+  /* Studio Text Styling */
+  .studio {
+    font-style: italic;
+  }
+  
+  /* Footer Styling */
+  footer {
+    font-size: 0.60em;
+    font-style: italic;
+    text-align: center;
+     
+    
+  }
+  
+  /* Phone Number Display Rules */
+  #mobile {
+    display: inline; 
+  }
+  
+  #desktop {
+    display: none; 
+  }
+
+  
+
+table {
+  width: 60%;
+  margin: 0 auto 1em auto; 
+  border: 1px solid #3F2860;
+  border-collapse: collapse;
+}
+
+
+td,
+th {
+  border: 1px solid #3F2860;
+  padding: 5px;
+}
+
+
+tr:nth-of-type(even) {
+  background-color: #DBE8E9;
+}
+
+
+caption {
+  margin: 1em;
+  font-weight: bold;
+  font-size: 120%;
+}
+
+
+  
+
+  /* chapter 11 */
+
+  .audio {
+    display: block;
+    margin: 1em;
+  }
+
+  
+
+  
+
+
+
+
+  /* Small screen size up to 599px */
+  @media screen and (max-width: 599px) {
+   
+
+    #flow {
+        display: flex; 
+        flex-direction: column;
+        max-width: 100%; 
+    }
+
+    nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: end;
+
+    }
+
+    #mathero, #loungehero  {
+        display: block; 
+        background-position: center;
+    }
+
+    #wrapper {
+        width: 100%;
+        padding: 1em;
+        background-color: #FFF;
+    }
+
+    section {
+        padding: 1em;
+    }
+
+    /* Assignment 9 Start */
+    form {
+      display: flex;
+      flex-direction: column;
+      padding-left: 1em;
+      width: 80%;
+      margin: auto; 
+    }
+
+    input,
+    textarea {
+      margin-bottom: 0.5em; 
+    }
+
+    /* Assignment 9 End */
+
+
+}
+  
+  /* Medium screensize 600px - 1024px */
+@media screen and (min-width: 600px) {
+    nav ul {
+      flex-wrap: nowrap; 
+      justify-content: flex-end; 
+    }
+    
+  
+    nav li {
+      width: 7em; 
+    }
+  
+    section {
+      padding-left: 2em; 
+      padding-right: 2em; 
+    }
+  
+    #mathero,
+    #loungehero {
+      display: block; 
+      padding-bottom: 1em;
+    }
+  
+    #flow {
+      display: flex; 
+      flex-direction: row;
+    }
+  
+    #mobile {
+      display: none; 
+    }
+  
+    #desktop {
+      display: inline; 
+    }
+
+    #wrapper {
+        
+      margin: auto; 
+      background-color: white;
+    }
+
+    /* Assignment 9 Start */
+
+    form {
+      display: grid;
+      width: 60%;
+      grid-template-columns: 12em 1fr; 
+      gap: 1em; 
+      margin-left: 0;   
+      margin-right: auto;
+      padding-left: 2em; 
+    }
+    
+    input[type="submit"] {
+      grid-column: 2;
+      width: 9em;
+    }
+    
+    
+    label {
+      text-align: right;
+      padding-top: 0.5em; 
+    }
+    /*Assignment 9 End */
+}
+  
+
+/*large screen size 1024px + */
+
+@media screen and (min-width: 1024px) {
+    header {
+      font-size: 120%; 
+      padding-top: 3em;
+    }
+    
+  
+    .home {
+      height: 50vh; 
+      padding-top: 5em;
+      padding-left: 8em;
+    }
+  
+    .content {
+      height: 30vh; 
+      padding-top: 1em;
+      padding-left: 8em;
+    }
+
+    #mathero, #loungehero  {
+        display: block;
+        background-position: center;
+    }
+  
+    #wrapper { 
+        width: 80%; 
+        margin: auto; 
+        background-color: white; 
+     
+    }
+
+    
+
+    main {
+        padding: 2em;
+        
+    }
+    
+      footer {
+        padding-top: 2em;
+        
+    }
+}
+  
+
+ 
